@@ -37,8 +37,9 @@ cd RTSI_FW
 ```
 ＊現在の実装では，ロボット設定ファイルとシナリオファイルの参照先を $HOME/RTSI_FW/ としているため，リポジトリはホームディレクトリ直下に配置する．
 
-FW内で利用するパッケージを取得・ビルドする．（以下ROS2の場合．ROS1の場合は適宜書き換えてください）
+FW内で利用するパッケージを取得・ビルドする．（以下ROS2の場合．ROS1の場合は対応するパッケージおよびビルドコマンドを使用する）
 ```bash
+source /opt/ros/humble/setup.bash
 cd ~/colcon_ws/src
 
 git clone -b ros1-ros2 --single-branch --sparse https://github.com/rsdlab/rois_env.git
@@ -53,7 +54,7 @@ source install/setup.bash
 ```
 
 ### 3.2 環境変数の設定
-`Systemoperate.py`の起動時には`ROS_WS`と`RTM_WS`を参照します。対象環境に合わせて両方を定義します。
+`Systemoperate.py`の起動時には`ROS_WS`と`RTM_WS`を参照する．対象環境に合わせて両方を定義する．
 
 ```bash
 # ROS2時の例（実際のワークスペースに合わせて変更）
@@ -86,7 +87,7 @@ Systemoperate.py実行時参照するファイルとして利用させるもの�
 | --- | --- |
 | `name` | 処理の名前 |
 | `package` | 処理するパッケージ名 |
-| `actions` | `controller`: 処理するPCのID<br>起動ファイルに応じて`cmd`，`system`，`module`にいずれか記載 |
+| `actions` | `controller`: 処理するPCのID<br>起動ファイルに応じて`cmd`，`system`，`module`にいずれかに記載 |
 | `checks` | `controller`: 処理するPCのID<br>`cmd`：実行コマンド<br>`arg`：コマンドの引数 |
 
 ＊チェックスクリプトとは，actionsで実行した処理が正常に完了しているか確認するスクリプトである.これは True か False のみを出力する必要がある．（例：data_monitor.py）
