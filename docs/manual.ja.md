@@ -25,7 +25,7 @@ Systemoperate.py
 - RTミドルウェア:OpenRTM-aist-2.0
 
 ## 3. 事前準備
-使用するPCにはROS,RTMなどの必要なミドルウェア，[Wasanbon](https://github.com/rsdlab/wasanbon)，[Wasanbon_webframework](https://github.com/rsdlab/wasanbon_webframework)を導入してあるものとする．
+使用するPCにはROS,RTMなどの必要なミドルウェア，[Wasanbon](https://github.com/rsdlab/wasanbon/tree/ros1-ros2)，[Wasanbon_webframework](https://github.com/rsdlab/wasanbon_webframework)を導入してあるものとする．
 Wasanbon，Wasanbon_webframeworkの導入に関しては各リポジトリのREADME参照．
 
 ### 3.1 リポジトリの取得
